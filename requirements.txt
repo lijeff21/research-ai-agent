@@ -1,0 +1,7 @@
+langchain
+wikipedia
+pydantic
+python-dotenv
+langchain-community
+langchain-anthropic
+langchain-openai
