@@ -1,0 +1,13 @@
+--- Research Output ---
+Timestamp: 2026-06-14 19:51:35
+
+Topic: first failed moon landing
+Summary: The first failed crewed Moon-landing mission in NASA's Apollo program was Apollo 13. Launched on April 11, 1970, it was intended to be the third crewed lunar landing. Two days into the flight, an oxygen tank in the service module exploded, disabling electrical power and life-support systems and forcing the crew to abort the landing and loop around the Moon before returning safely to Earth.
+Sources:
+- Wikipedia: Moon landing
+- Search result: Apollo 13 / first failed moon landing mission Apollo program Apollo 13 1970
+Tools used:
+- multi_tool_use.parallel
+- functions.search
+- functions.wikipedia
+

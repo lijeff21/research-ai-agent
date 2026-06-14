@@ -5,3 +5,5 @@ python-dotenv
 langchain-community
 langchain-anthropic
 langchain-openai
+ddgs
+urllib3<2.0
